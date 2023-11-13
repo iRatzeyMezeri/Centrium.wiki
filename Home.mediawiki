@@ -1,0 +1,4 @@
+== Welcome to the Centrium Mod Wiki! ==
+==== This wiki is about the Centrium Mod in Mindustry, Which is a mediocre-sized content mod made by InxieRatZey. ====
+
+The Mod currently adds 4 [[Items]] , 4 [[Liquids]], 6 [[Turrets]], 4 [[Status Effects]], and several other things.
